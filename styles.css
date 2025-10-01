@@ -17,11 +17,17 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-x: hidden;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
     color: var(--dark-gray);
     overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
 }
 
 /* Animaciones generales */
@@ -1126,6 +1132,29 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
+    /* Ajustes del logo y navbar para móviles */
+    .logo-img {
+        height: 35px !important;
+        width: auto;
+    }
+    
+    .brand-text {
+        font-size: 1.2rem;
+        margin-left: 8px;
+    }
+    
+    .navbar-brand {
+        padding: 0;
+    }
+    
+    .custom-navbar {
+        padding: 0.8rem 0;
+    }
+    
+    .custom-navbar.scrolled {
+        padding: 0.4rem 0;
+    }
+    
     .hero-title {
         font-size: 2.5rem;
     }
@@ -1196,9 +1225,51 @@ body {
         margin: 1rem;
         background: var(--white);
     }
+    
+    /* Asegurar que no haya overflow horizontal */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+        max-width: 100%;
+    }
+    
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    
+    .col-12,
+    [class*="col-"] {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
 }
 
 @media (max-width: 576px) {
+    /* Ajustes del logo para pantallas muy pequeñas */
+    .logo-img {
+        height: 30px !important;
+        width: auto;
+    }
+    
+    .brand-text {
+        font-size: 1rem;
+        margin-left: 6px;
+    }
+    
+    .navbar-brand {
+        padding: 0;
+        align-items: center;
+    }
+    
+    .custom-navbar {
+        padding: 0.6rem 0;
+    }
+    
+    .custom-navbar.scrolled {
+        padding: 0.3rem 0;
+    }
+    
     .hero-section {
         height: 80vh;
     }
@@ -1227,4 +1298,114 @@ body {
         margin-right: 0;
         margin-bottom: 1rem;
     }
+    
+    /* Controles adicionales para pantallas muy pequeñas */
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .hero-content {
+        padding: 0 10px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-title {
+        font-size: 1.8rem;
+    }
+    
+    /* Asegurar que elementos flotantes no salgan del viewport */
+    .floating-buttons {
+        right: 10px;
+        bottom: 10px;
+    }
+    
+    /* Corregir cualquier elemento que pueda desbordarse */
+    .row {
+        margin-left: -10px;
+        margin-right: -10px;
+    }
+    
+    [class*="col-"] {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+/* Media query adicional para dispositivos muy pequeños */
+@media (max-width: 480px) {
+    /* Ajustes ultra compactos del logo */
+    .logo-img {
+        height: 28px !important;
+        width: auto;
+    }
+    
+    .brand-text {
+        font-size: 0.9rem;
+        margin-left: 5px;
+    }
+    
+    .custom-navbar {
+        padding: 0.5rem 0;
+    }
+    
+    .custom-navbar.scrolled {
+        padding: 0.25rem 0;
+    }
+    
+    /* Ajustar el contenedor del navbar */
+    .navbar-brand {
+        max-width: calc(100vw - 100px); /* Dejar espacio para el botón de menú */
+    }
+}
+
+/* Estilos adicionales para prevenir scroll horizontal en cualquier dispositivo */
+@media (max-width: 992px) {
+    /* Asegurar que todos los contenedores se mantengan dentro del viewport */
+    .container,
+    .container-fluid {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+    
+    /* Prevenir que elementos con posición absoluta causen scroll horizontal */
+    .hero-shapes,
+    .shape {
+        overflow: hidden;
+        max-width: 100vw;
+    }
+    
+    /* Asegurar que las imágenes no se desborden */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Prevenir scroll horizontal en elementos con texto largo */
+    .hero-title,
+    .page-title,
+    .section-title {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+}
+
+/* Controles globales para prevenir scroll horizontal */
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+/* Asegurar que Bootstrap no cause problemas */
+.container,
+.container-fluid {
+    overflow-x: hidden;
+}
+
+.row {
+    overflow-x: hidden;
 }
