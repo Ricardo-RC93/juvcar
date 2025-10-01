@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contáctanos - JUV CAR</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome para iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar fijo y animado -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+      <div class="container">
+        <a class="navbar-brand animated-brand" href="index.html">
+          <img
+            src="logo_juan_5-removebg-preview.png"
+            alt="JUV CAR"
+            height="50"
+            class="logo-img"
+          />
+          <span class="brand-text">JUV CAR</span>
+        </a>
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="index.html">
+                <i class="fas fa-home"></i> Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="nosotros.html">
+                <i class="fas fa-users"></i> Nosotros
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="servicios.html">
+                <i class="fas fa-car"></i> Servicios
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active animated-link" href="contactanos.html">
+                <i class="fas fa-envelope"></i> Contáctanos
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section Contacto -->
+    <section class="hero-section-small">
+      <div class="hero-overlay"></div>
+      <div class="container h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col-12 text-center">
+            <h1 class="page-title animated fadeInUp">Contáctanos</h1>
+            <p class="page-subtitle animated fadeInUp delay-1">
+              Estamos aquí para ayudarte a transformar tu vehículo
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Información de Contacto -->
+    <section class="contact-info py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h4>Nuestra Ubicación</h4>
+              <p>
+                Calle Principal #123<br />
+                Zona Industrial<br />
+                Ciudad, Estado 12345
+              </p>
+              <a
+                href="https://maps.google.com"
+                target="_blank"
+                class="btn btn-outline-primary"
+              >
+                <i class="fas fa-directions"></i> Ver en Mapa
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <h4>Teléfonos</h4>
+              <p>
+                <strong>Principal:</strong> +1 (555) 123-4567<br />
+                <strong>WhatsApp:</strong> +1 (555) 123-4568<br />
+                <strong>Emergencias:</strong> +1 (555) 123-4569
+              </p>
+              <a href="tel:+15551234567" class="btn btn-outline-primary">
+                <i class="fas fa-phone"></i> Llamar Ahora
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h4>Correo Electrónico</h4>
+              <p>
+                <strong>General:</strong> info@juvcar.com<br />
+                <strong>Ventas:</strong> ventas@juvcar.com<br />
+                <strong>Soporte:</strong> soporte@juvcar.com
+              </p>
+              <a href="mailto:info@juvcar.com" class="btn btn-outline-primary">
+                <i class="fas fa-envelope"></i> Enviar Email
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <h4>Horarios de Atención</h4>
+              <p>
+                <strong>Lunes - Viernes:</strong> 8:00 AM - 6:00 PM<br />
+                <strong>Sábados:</strong> 9:00 AM - 4:00 PM<br />
+                <strong>Domingos:</strong> Cerrado
+              </p>
+              <button
+                class="btn btn-outline-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#scheduleModal"
+              >
+                <i class="fas fa-calendar"></i> Agendar Cita
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <h4>WhatsApp</h4>
+              <p>
+                Chatea con nosotros directamente<br />
+                para consultas rápidas y<br />
+                cotizaciones inmediatas
+              </p>
+              <a
+                href="https://wa.me/15551234568"
+                target="_blank"
+                class="btn btn-outline-primary"
+              >
+                <i class="fab fa-whatsapp"></i> Chatear
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <h4>Redes Sociales</h4>
+              <p>
+                Síguenos en nuestras redes<br />
+                para ver nuestros trabajos<br />
+                más recientes
+              </p>
+              <div class="social-links">
+                <a href="#" class="social-link"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="social-link"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="contact-form-section py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Envíanos un Mensaje</h2>
+            <p class="section-subtitle">
+              Completa el formulario y nos pondremos en contacto contigo
+            </p>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="contact-form-card">
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="firstName" class="form-label">Nombre *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="firstName"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor ingresa tu nombre.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="lastName" class="form-label">Apellido *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="lastName"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor ingresa tu apellido.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label"
+                      >Correo Electrónico *</label
+                    >
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor ingresa un correo válido.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Teléfono *</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor ingresa tu teléfono.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="vehicleType" class="form-label"
+                      >Modelo de Vehículo</label
+                    >
+                    <select class="form-select" id="vehicleType">
+                      <option value="">Selecciona tu modelo...</option>
+
+                      <!-- Toyota -->
+                      <optgroup label="Toyota">
+                        <option value="toyota-yaris">Toyota Yaris</option>
+                        <option value="toyota-corolla">Toyota Corolla</option>
+                        <option value="toyota-camry">Toyota Camry</option>
+                        <option value="toyota-rav4">Toyota RAV4</option>
+                        <option value="toyota-hilux">Toyota Hilux</option>
+                        <option value="toyota-land-cruiser">
+                          Toyota Land Cruiser
+                        </option>
+                        <option value="toyota-prius">Toyota Prius</option>
+                        <option value="toyota-avanza">Toyota Avanza</option>
+                        <option value="toyota-rush">Toyota Rush</option>
+                      </optgroup>
+
+                      <!-- Hyundai -->
+                      <optgroup label="Hyundai">
+                        <option value="hyundai-accent">Hyundai Accent</option>
+                        <option value="hyundai-elantra">Hyundai Elantra</option>
+                        <option value="hyundai-tucson">Hyundai Tucson</option>
+                        <option value="hyundai-santa-fe">
+                          Hyundai Santa Fe
+                        </option>
+                        <option value="hyundai-creta">Hyundai Creta</option>
+                        <option value="hyundai-grand-i10">
+                          Hyundai Grand i10
+                        </option>
+                      </optgroup>
+
+                      <!-- Nissan -->
+                      <optgroup label="Nissan">
+                        <option value="nissan-versa">Nissan Versa</option>
+                        <option value="nissan-sentra">Nissan Sentra</option>
+                        <option value="nissan-altima">Nissan Altima</option>
+                        <option value="nissan-x-trail">Nissan X-Trail</option>
+                        <option value="nissan-frontier">Nissan Frontier</option>
+                        <option value="nissan-kicks">Nissan Kicks</option>
+                        <option value="nissan-march">Nissan March</option>
+                      </optgroup>
+
+                      <!-- Kia -->
+                      <optgroup label="Kia">
+                        <option value="kia-rio">Kia Rio</option>
+                        <option value="kia-forte">Kia Forte</option>
+                        <option value="kia-sportage">Kia Sportage</option>
+                        <option value="kia-sorento">Kia Sorento</option>
+                        <option value="kia-picanto">Kia Picanto</option>
+                        <option value="kia-seltos">Kia Seltos</option>
+                      </optgroup>
+
+                      <!-- Chevrolet -->
+                      <optgroup label="Chevrolet">
+                        <option value="chevrolet-spark">Chevrolet Spark</option>
+                        <option value="chevrolet-sail">Chevrolet Sail</option>
+                        <option value="chevrolet-cruze">Chevrolet Cruze</option>
+                        <option value="chevrolet-tracker">
+                          Chevrolet Tracker
+                        </option>
+                        <option value="chevrolet-captiva">
+                          Chevrolet Captiva
+                        </option>
+                        <option value="chevrolet-n300">Chevrolet N300</option>
+                      </optgroup>
+
+                      <!-- Suzuki -->
+                      <optgroup label="Suzuki">
+                        <option value="suzuki-swift">Suzuki Swift</option>
+                        <option value="suzuki-baleno">Suzuki Baleno</option>
+                        <option value="suzuki-vitara">Suzuki Vitara</option>
+                        <option value="suzuki-alto">Suzuki Alto</option>
+                        <option value="suzuki-ertiga">Suzuki Ertiga</option>
+                      </optgroup>
+
+                      <!-- Mazda -->
+                      <optgroup label="Mazda">
+                        <option value="mazda-2">Mazda 2</option>
+                        <option value="mazda-3">Mazda 3</option>
+                        <option value="mazda-6">Mazda 6</option>
+                        <option value="mazda-cx3">Mazda CX-3</option>
+                        <option value="mazda-cx5">Mazda CX-5</option>
+                        <option value="mazda-bt50">Mazda BT-50</option>
+                      </optgroup>
+
+                      <!-- Mitsubishi -->
+                      <optgroup label="Mitsubishi">
+                        <option value="mitsubishi-mirage">
+                          Mitsubishi Mirage
+                        </option>
+                        <option value="mitsubishi-lancer">
+                          Mitsubishi Lancer
+                        </option>
+                        <option value="mitsubishi-asx">Mitsubishi ASX</option>
+                        <option value="mitsubishi-montero">
+                          Mitsubishi Montero
+                        </option>
+                        <option value="mitsubishi-l200">Mitsubishi L200</option>
+                      </optgroup>
+
+                      <!-- Honda -->
+                      <optgroup label="Honda">
+                        <option value="honda-city">Honda City</option>
+                        <option value="honda-civic">Honda Civic</option>
+                        <option value="honda-accord">Honda Accord</option>
+                        <option value="honda-crv">Honda CR-V</option>
+                        <option value="honda-hrv">Honda HR-V</option>
+                        <option value="honda-pilot">Honda Pilot</option>
+                      </optgroup>
+
+                      <!-- Volkswagen -->
+                      <optgroup label="Volkswagen">
+                        <option value="volkswagen-gol">Volkswagen Gol</option>
+                        <option value="volkswagen-polo">Volkswagen Polo</option>
+                        <option value="volkswagen-vento">
+                          Volkswagen Vento
+                        </option>
+                        <option value="volkswagen-jetta">
+                          Volkswagen Jetta
+                        </option>
+                        <option value="volkswagen-tiguan">
+                          Volkswagen Tiguan
+                        </option>
+                        <option value="volkswagen-amarok">
+                          Volkswagen Amarok
+                        </option>
+                      </optgroup>
+
+                      <!-- Ford -->
+                      <optgroup label="Ford">
+                        <option value="ford-fiesta">Ford Fiesta</option>
+                        <option value="ford-focus">Ford Focus</option>
+                        <option value="ford-fusion">Ford Fusion</option>
+                        <option value="ford-ecosport">Ford EcoSport</option>
+                        <option value="ford-escape">Ford Escape</option>
+                        <option value="ford-ranger">Ford Ranger</option>
+                      </optgroup>
+
+                      <!-- Otros -->
+                      <optgroup label="Otros">
+                        <option value="great-wall">Great Wall</option>
+                        <option value="chery">Chery</option>
+                        <option value="byd">BYD</option>
+                        <option value="jeep">Jeep</option>
+                        <option value="subaru">Subaru</option>
+                        <option value="isuzu">Isuzu</option>
+                        <option value="ssangyong">SsangYong</option>
+                        <option value="peugeot">Peugeot</option>
+                        <option value="renault">Renault</option>
+                        <option value="otro">Otro modelo</option>
+                      </optgroup>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="serviceType" class="form-label"
+                      >Servicio de Interés</label
+                    >
+                    <select class="form-select" id="serviceType">
+                      <option value="">Selecciona...</option>
+                      <option value="tapiceria-completa">
+                        Tapicería Completa
+                      </option>
+                      <option value="asientos-personalizados">
+                        Asientos Personalizados
+                      </option>
+                      <option value="reparaciones">Reparaciones</option>
+                      <option value="tablero">Tablero Personalizado</option>
+                      <option value="paneles-puertas">
+                        Paneles de Puertas
+                      </option>
+                      <option value="techo">Tapizado de Techo</option>
+                      <option value="cotizacion">Solo Cotización</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="budget" class="form-label"
+                      >Presupuesto Aproximado
+                    </label>
+                    <select class="form-select" id="budget">
+                      <option value="">Selecciona...</option>
+                      <option value="1000-2000">S/ 1,000 - S/ 2,000</option>
+                      <option value="2000-4000">S/ 2,000 - S/ 4,000</option>
+                      <option value="4000-6000">S/ 4,000 - S/ 6,000</option>
+                      <option value="6000-8000">S/ 6,000 - S/ 8,000</option>
+                      <option value="8000-12000">S/ 8,000 - S/ 12,000</option>
+                      <option value="12000-18000">S/ 12,000 - S/ 18,000</option>
+                      <option value="18000+">Más de S/ 18,000</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Mensaje *</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      rows="5"
+                      required
+                      placeholder="Describe tu proyecto, necesidades específicas, o cualquier pregunta que tengas..."
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Por favor ingresa tu mensaje.
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="newsletter"
+                      />
+                      <label class="form-check-label" for="newsletter">
+                        Deseo recibir noticias y promociones especiales
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="privacy"
+                        required
+                      />
+                      <label class="form-check-label" for="privacy">
+                        Acepto la política de privacidad y términos de servicio
+                        *
+                      </label>
+                      <div class="invalid-feedback">
+                        Debes aceptar los términos para continuar.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="text-center mt-4">
+                  <button
+                    type="submit"
+                    class="btn btn-primary btn-lg custom-btn"
+                  >
+                    <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="map-section">
+      <div class="container-fluid px-0">
+        <div class="map-placeholder">
+          <div class="map-overlay">
+            <div class="map-content">
+              <h4><i class="fas fa-map-marker-alt"></i> Visítanos</h4>
+              <p>Calle Principal #123, Zona Industrial</p>
+              <a
+                href="https://maps.google.com"
+                target="_blank"
+                class="btn btn-primary custom-btn"
+              >
+                Abrir en Google Maps
+              </a>
+            </div>
+          </div>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.98731968459391!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1ses!2sus!4v1633024800000!5m2!1ses!2sus"
+            width="100%"
+            height="400"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <p class="section-subtitle">Respuestas a las dudas más comunes</p>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faq1">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse1"
+                  >
+                    ¿Cuánto tiempo toma completar un proyecto?
+                  </button>
+                </h2>
+                <div
+                  id="collapse1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    El tiempo varía según el tipo de proyecto. Una tapicería
+                    completa puede tomar de 5 a 10 días laborales, mientras que
+                    reparaciones menores se completan en 1-2 días. Te daremos un
+                    tiempo estimado específico después de evaluar tu vehículo.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faq2">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse2"
+                  >
+                    ¿Ofrecen garantía en sus trabajos?
+                  </button>
+                </h2>
+                <div
+                  id="collapse2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Sí, todos nuestros trabajos incluyen una garantía de 5 años
+                    en materiales y mano de obra. También ofrecemos
+                    mantenimiento gratuito durante el primer año.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faq3">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse3"
+                  >
+                    ¿Puedo elegir el color y tipo de cuero?
+                  </button>
+                </h2>
+                <div
+                  id="collapse3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Absolutamente. Tenemos una amplia gama de colores, texturas
+                    y tipos de cuero disponibles. También trabajamos con
+                    alcantara, fibra de carbono y otros materiales premium según
+                    tus preferencias.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faq4">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse4"
+                  >
+                    ¿Trabajan con todos los tipos de vehículos?
+                  </button>
+                </h2>
+                <div
+                  id="collapse4"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Sí, trabajamos con automóviles, SUVs, pickups, vans,
+                    motocicletas y vehículos comerciales. Cada proyecto se
+                    personaliza según las especificaciones del vehículo.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faq5">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse5"
+                  >
+                    ¿Cómo funciona el proceso de cotización?
+                  </button>
+                </h2>
+                <div
+                  id="collapse5"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Primero evaluamos tu vehículo y discutimos tus necesidades.
+                    Luego creamos un diseño personalizado y te proporcionamos
+                    una cotización detallada sin compromiso. La evaluación
+                    inicial es gratuita.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="footer-brand">
+              <img
+                src="logo_juan_5-removebg-preview.png"
+                alt="JUV CAR"
+                height="40"
+              />
+              <span>JUV CAR</span>
+            </div>
+            <p class="footer-text">
+              Interiores de cuero a medida con la más alta calidad y diseño
+              personalizado.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <h5>Contacto</h5>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> info@juvcar.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Tu dirección aquí</p>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row">
+          <div class="col-12 text-center">
+            <p class="copyright">
+              &copy; 2025 JUV CAR. Todos los derechos reservados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botones Flotantes -->
+    <div class="floating-buttons">
+      <!-- Botón de llamada -->
+      <a href="tel:+15551234567" class="floating-btn call-btn" title="Llamar">
+        <i class="fas fa-phone"></i>
+      </a>
+
+      <!-- Botón de chat -->
+      <button
+        class="floating-btn chat-btn"
+        title="Chatear"
+        data-bs-toggle="modal"
+        data-bs-target="#chatModal"
+      >
+        <i class="fas fa-comments"></i>
+      </button>
+    </div>
+
+    <!-- Modal de Chat -->
+    <div class="modal fade" id="chatModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-comments"></i> Chatear con nosotros
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="chatForm">
+              <div class="mb-3">
+                <label for="chatName" class="form-label">Nombre *</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="chatName"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="chatPhone" class="form-label">Teléfono *</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="chatPhone"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="chatMessage" class="form-label">Mensaje *</label>
+                <textarea
+                  class="form-control"
+                  id="chatMessage"
+                  rows="4"
+                  required
+                  placeholder="Escribe tu mensaje aquí..."
+                ></textarea>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancelar
+            </button>
+            <button
+              type="submit"
+              form="chatForm"
+              class="btn btn-primary custom-btn"
+            >
+              <i class="fas fa-paper-plane"></i> Enviar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal para Agendar Cita -->
+    <div class="modal fade" id="scheduleModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-calendar"></i> Agendar Cita
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="scheduleForm">
+              <div class="mb-3">
+                <label for="scheduleName" class="form-label"
+                  >Nombre Completo *</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="scheduleName"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="schedulePhone" class="form-label">Teléfono *</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="schedulePhone"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="scheduleDate" class="form-label"
+                  >Fecha Preferida *</label
+                >
+                <input
+                  type="date"
+                  class="form-control"
+                  id="scheduleDate"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="scheduleTime" class="form-label"
+                  >Hora Preferida *</label
+                >
+                <select class="form-select" id="scheduleTime" required>
+                  <option value="">Selecciona...</option>
+                  <option value="08:00">8:00 AM</option>
+                  <option value="09:00">9:00 AM</option>
+                  <option value="10:00">10:00 AM</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                  <option value="15:00">3:00 PM</option>
+                  <option value="16:00">4:00 PM</option>
+                  <option value="17:00">5:00 PM</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="scheduleService" class="form-label"
+                  >Tipo de Servicio</label
+                >
+                <select class="form-select" id="scheduleService">
+                  <option value="">Selecciona...</option>
+                  <option value="evaluacion">Evaluación y Cotización</option>
+                  <option value="tapiceria-completa">Tapicería Completa</option>
+                  <option value="reparacion">Reparación</option>
+                  <option value="consulta">Consulta General</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="scheduleNotes" class="form-label"
+                  >Notas Adicionales</label
+                >
+                <textarea
+                  class="form-control"
+                  id="scheduleNotes"
+                  rows="3"
+                  placeholder="Información adicional sobre tu vehículo o necesidades..."
+                ></textarea>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancelar
+            </button>
+            <button
+              type="submit"
+              form="scheduleForm"
+              class="btn btn-primary custom-btn"
+            >
+              <i class="fas fa-calendar-check"></i> Agendar Cita
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript personalizado -->
+    <script src="script.js"></script>
+  </body>
+</html>

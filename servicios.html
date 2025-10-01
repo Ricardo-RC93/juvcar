@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servicios - JUV CAR</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome para iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar fijo y animado -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+      <div class="container">
+        <a class="navbar-brand animated-brand" href="index.html">
+          <img
+            src="logo_juan_5-removebg-preview.png"
+            alt="JUV CAR"
+            height="50"
+            class="logo-img"
+          />
+          <span class="brand-text">JUV CAR</span>
+        </a>
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="index.html">
+                <i class="fas fa-home"></i> Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="nosotros.html">
+                <i class="fas fa-users"></i> Nosotros
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active animated-link" href="servicios.html">
+                <i class="fas fa-car"></i> Servicios
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link animated-link" href="contactanos.html">
+                <i class="fas fa-envelope"></i> Contáctanos
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section Servicios -->
+    <section class="hero-section-small">
+      <div class="hero-overlay"></div>
+      <div class="container h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col-12 text-center">
+            <h1 class="page-title animated fadeInUp">Nuestros Servicios</h1>
+            <p class="page-subtitle animated fadeInUp delay-1">
+              Soluciones completas en tapicería automotriz de lujo
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios Principales -->
+    <section class="main-services py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Servicios Principales</h2>
+            <p class="section-subtitle">
+              Especialistas en transformar tu vehículo
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-car-side fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal1"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Tapicería Completa</h4>
+                <p>
+                  Renovación completa del interior de tu vehículo con cuero
+                  premium, diseño personalizado y acabados de lujo.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li>
+                      <i class="fas fa-check"></i> Asientos delanteros y
+                      traseros
+                    </li>
+                    <li><i class="fas fa-check"></i> Paneles de puertas</li>
+                    <li><i class="fas fa-check"></i> Tablero personalizado</li>
+                    <li><i class="fas fa-check"></i> Consola central</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$2,500</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-chair fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal2"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Asientos Personalizados</h4>
+                <p>
+                  Diseños únicos y ergonómicos para asientos con patrones
+                  exclusivos, logotipos bordados y máximo confort.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Diseños únicos</li>
+                    <li>
+                      <i class="fas fa-check"></i> Bordados personalizados
+                    </li>
+                    <li><i class="fas fa-check"></i> Materiales premium</li>
+                    <li><i class="fas fa-check"></i> Ergonomía avanzada</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$800</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-tools fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal3"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Reparaciones</h4>
+                <p>
+                  Restauración y reparación de tapicería dañada, desgarros,
+                  desgaste y manchas con técnicas profesionales.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li>
+                      <i class="fas fa-check"></i> Reparación de desgarros
+                    </li>
+                    <li><i class="fas fa-check"></i> Restauración de color</li>
+                    <li><i class="fas fa-check"></i> Limpieza profunda</li>
+                    <li><i class="fas fa-check"></i> Protección UV</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$150</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-tachometer-alt fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal4"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Tableros Personalizados</h4>
+                <p>
+                  Forrado completo del tablero con cuero, fibra de carbono o
+                  materiales premium con acabados modernos.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Cuero genuino</li>
+                    <li><i class="fas fa-check"></i> Fibra de carbono</li>
+                    <li>
+                      <i class="fas fa-check"></i> Acabados mate/brillante
+                    </li>
+                    <li><i class="fas fa-check"></i> Costuras decorativas</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$600</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-door-open fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal5"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Paneles de Puertas</h4>
+                <p>
+                  Renovación completa de paneles de puertas con materiales de
+                  lujo y detalles personalizados.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Forrado completo</li>
+                    <li><i class="fas fa-check"></i> Insertos decorativos</li>
+                    <li><i class="fas fa-check"></i> Acolchado premium</li>
+                    <li><i class="fas fa-check"></i> Iluminación LED</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$400</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-card-detailed">
+              <div class="service-image">
+                <div class="image-placeholder-service">
+                  <i class="fas fa-couch fa-4x"></i>
+                </div>
+                <div class="service-overlay">
+                  <button
+                    class="btn btn-primary custom-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#serviceModal6"
+                  >
+                    Ver Detalles
+                  </button>
+                </div>
+              </div>
+              <div class="service-content">
+                <h4>Tapizado de Techo</h4>
+                <p>
+                  Renovación del techo interior con materiales especializados,
+                  patrones únicos y acabados elegantes.
+                </p>
+                <div class="service-features">
+                  <ul class="list-unstyled">
+                    <li>
+                      <i class="fas fa-check"></i> Materiales especializados
+                    </li>
+                    <li>
+                      <i class="fas fa-check"></i> Patrones personalizados
+                    </li>
+                    <li><i class="fas fa-check"></i> Acabados suaves</li>
+                    <li><i class="fas fa-check"></i> Instalación perfecta</li>
+                  </ul>
+                </div>
+                <div class="service-price">
+                  <span class="price-from">Desde</span>
+                  <span class="price-amount">$300</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tipos de Materiales -->
+    <section class="materials py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Materiales Premium</h2>
+            <p class="section-subtitle">
+              Solo trabajamos con los mejores materiales del mercado
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="material-card">
+              <div class="material-icon">
+                <i class="fas fa-gem"></i>
+              </div>
+              <h5>Cuero Nappa</h5>
+              <p>
+                Cuero premium de grano completo, suave al tacto y extremadamente
+                duradero.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="material-card">
+              <div class="material-icon">
+                <i class="fas fa-layer-group"></i>
+              </div>
+              <h5>Cuero Perforado</h5>
+              <p>
+                Cuero con perforaciones especiales que mejoran la ventilación y
+                el estilo.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="material-card">
+              <div class="material-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h5>Alcantara</h5>
+              <p>
+                Material sintético de alta gama con textura única y resistencia
+                superior.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="material-card">
+              <div class="material-icon">
+                <i class="fas fa-fire"></i>
+              </div>
+              <h5>Fibra de Carbono</h5>
+              <p>
+                Material moderno y liviano perfecto para acabados deportivos y
+                elegantes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso de Trabajo -->
+    <section class="work-process py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Nuestro Proceso</h2>
+            <p class="section-subtitle">
+              Desde la consulta hasta la entrega final
+            </p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker">1</div>
+            <div class="timeline-content">
+              <h5>Consulta y Evaluación</h5>
+              <p>
+                Evaluamos tu vehículo y discutimos tus necesidades y
+                preferencias de diseño.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">2</div>
+            <div class="timeline-content">
+              <h5>Diseño y Cotización</h5>
+              <p>
+                Creamos un diseño personalizado y te proporcionamos una
+                cotización detallada.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">3</div>
+            <div class="timeline-content">
+              <h5>Selección de Materiales</h5>
+              <p>
+                Elegimos juntos los materiales perfectos para tu proyecto
+                específico.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">4</div>
+            <div class="timeline-content">
+              <h5>Fabricación</h5>
+              <p>
+                Nuestros artesanos trabajan meticulosamente cada pieza con
+                precisión artesanal.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">5</div>
+            <div class="timeline-content">
+              <h5>Instalación</h5>
+              <p>Instalamos todo con cuidado extremo y atención al detalle.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">6</div>
+            <div class="timeline-content">
+              <h5>Entrega Final</h5>
+              <p>
+                Inspección final y entrega de tu vehículo completamente
+                transformado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Garantía -->
+    <section class="warranty py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h2 class="section-title text-start">Garantía Total</h2>
+            <p class="lead">
+              Respaldamos nuestro trabajo con una garantía completa porque
+              confiamos en la calidad de nuestros materiales y la excelencia de
+              nuestro trabajo.
+            </p>
+            <div class="warranty-features">
+              <div class="warranty-item">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                  <h5>5 Años de Garantía</h5>
+                  <p>Cobertura completa en materiales y mano de obra</p>
+                </div>
+              </div>
+              <div class="warranty-item">
+                <i class="fas fa-tools"></i>
+                <div>
+                  <h5>Mantenimiento Gratuito</h5>
+                  <p>Servicios de limpieza y mantenimiento sin costo</p>
+                </div>
+              </div>
+              <div class="warranty-item">
+                <i class="fas fa-headset"></i>
+                <div>
+                  <h5>Soporte 24/7</h5>
+                  <p>Atención al cliente siempre disponible</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="warranty-image">
+              <div class="image-placeholder">
+                <i class="fas fa-certificate fa-8x"></i>
+                <p>Certificado de garantía</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <h2 class="cta-title">¿Listo para transformar tu vehículo?</h2>
+            <p class="cta-subtitle">
+              Solicita una cotización gratuita y sin compromiso
+            </p>
+            <div class="cta-buttons">
+              <a
+                href="contactanos.html"
+                class="btn btn-primary btn-lg custom-btn me-3"
+              >
+                <i class="fas fa-calculator"></i> Cotización Gratuita
+              </a>
+              <button
+                class="btn btn-outline-light btn-lg custom-btn-outline"
+                data-bs-toggle="modal"
+                data-bs-target="#chatModal"
+              >
+                <i class="fas fa-comments"></i> Chatear Ahora
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="footer-brand">
+              <img
+                src="logo_juan_5-removebg-preview.png"
+                alt="JUV CAR"
+                height="40"
+              />
+              <span>JUV CAR</span>
+            </div>
+            <p class="footer-text">
+              Interiores de cuero a medida con la más alta calidad y diseño
+              personalizado.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <h5>Contacto</h5>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> info@juvcar.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Tu dirección aquí</p>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="row">
+          <div class="col-12 text-center">
+            <p class="copyright">
+              &copy; 2025 JUV CAR. Todos los derechos reservados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botones Flotantes -->
+    <div class="floating-buttons">
+      <!-- Botón de llamada -->
+      <a href="tel:+15551234567" class="floating-btn call-btn" title="Llamar">
+        <i class="fas fa-phone"></i>
+      </a>
+
+      <!-- Botón de chat -->
+      <button
+        class="floating-btn chat-btn"
+        title="Chatear"
+        data-bs-toggle="modal"
+        data-bs-target="#chatModal"
+      >
+        <i class="fas fa-comments"></i>
+      </button>
+    </div>
+
+    <!-- Modal de Chat -->
+    <div class="modal fade" id="chatModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-comments"></i> Chatear con nosotros
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="chatForm">
+              <div class="mb-3">
+                <label for="chatName" class="form-label">Nombre *</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="chatName"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="chatPhone" class="form-label">Teléfono *</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="chatPhone"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="chatMessage" class="form-label">Mensaje *</label>
+                <textarea
+                  class="form-control"
+                  id="chatMessage"
+                  rows="4"
+                  required
+                  placeholder="Escribe tu mensaje aquí..."
+                ></textarea>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancelar
+            </button>
+            <button
+              type="submit"
+              form="chatForm"
+              class="btn btn-primary custom-btn"
+            >
+              <i class="fas fa-paper-plane"></i> Enviar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript personalizado -->
+    <script src="script.js"></script>
+  </body>
+</html>
